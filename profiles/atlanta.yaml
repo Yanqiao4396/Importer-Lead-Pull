@@ -1,0 +1,30 @@
+# Target profile: the filters for which companies a run looks for and how they are scored.
+# Use it with `warekits run --profile atlanta`, or make it the default with run.profile in config.yaml.
+# Anything left out here comes from config.yaml. Check the result with `warekits conditions --profile atlanta`.
+description: "Atlanta first, then its nearby cities, then Georgia's top cities"
+
+sources:
+  importinfo_index:
+    enabled: true
+    start_cities: ["georgia/atlanta"]   # city pages read first, in this order
+    follow_nearby: true                 # then the cities ImportInfo lists near them (the metro)
+    states: ["georgia"]                 # then each state's own page and its top cities
+    max_index_pages: 40                 # location pages per run (count toward http.max_pages_per_host)
+    min_records_90d: 1                  # skip companies with fewer shipments in the last 90 days
+    # skip_name_words: [...]            # forwarder/carrier words to skip; leave out for the built-in list
+  search_api:
+    use_for_discovery: false            # true: also search ImportInfo nationwide (costs Tavily credits)
+
+# Only used when search_api.use_for_discovery is true.
+query_plan:
+  hs_first: ["9403.10","9403.20","9403.30","9403.40","9403.50","9403.60",
+             "9403.70","9403.82","9403.83","9403.89","9403.91","9403.99"]
+  product_terms: ["kitchen cabinets", "bathroom vanity", "furniture", "RTA cabinets"]
+  lower_priority_terms: ["flooring", "tile", "bath fixtures", "interior doors"]
+  seed_cities: ["Norcross, GA", "Dalton, GA"]
+
+scoring:
+  asia_origins: ["China", "Vietnam", "Thailand", "Malaysia"]
+  goods_points: { furniture_9403: 25, other_bulky: 15, general_wholesale: 5 }
+  priority_a_min: 40
+  priority_b_min: 25

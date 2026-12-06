@@ -1,0 +1,58 @@
+ImportInfo
+Companies
+HARBOR DEMO TRADING LLC
+HARBOR DEMO TRADING LLC
+300 TEST BLVD SAVANNAH GA 31401 US
+Summary Information
+Total Records	33
+Consignee Records	33
+Notify Party Records	0
+First Shipment on File	Mar 3rd, 2019
+Most Recent Shipment on File	Nov 15th, 2026
+Records in Last 30 Days	2
+Records in Last 90 Days	4
+Records in the Past Year	15
+Associated Companies
+Company Name	Recent Shipment	Total Records	Associations
+NINGBO DEMO GENERAL TRADING CO	Nov 15th, 2026	12	Shipper
+25 Most Recent Bills of Lading
+Run Date	Master BOL	House BOL	Voyage #	Bill Type	Carrier Code	IMO #	Vessel Name	Arrival Date	US Port	Foreign Port	Place of Receipt	Quantity	Weight	Type of Service	Shipper	Consignee	Notify Party	Commodity
+2026-11-20	DEMO000123		001E	House	DEMO		DEMO VOYAGER	Nov 15th, 2026	Savannah, Georgia	Ningbo, China	Ningbo, China	120 CTN	3100 KG	FCL/FCL	NINGBO DEMO GENERAL TRADING CO	DEMO OCEAN FORWARDING INC		MIXED HOUSEHOLD GOODS
+2026-11-20	DEMO000123		001E	House	DEMO		DEMO VOYAGER	Oct 1st, 2026	Savannah, Georgia	Ningbo, China	Ningbo, China	120 CTN	2800 KG	FCL/FCL	NINGBO DEMO GENERAL TRADING CO	DEMO OCEAN FORWARDING INC		MIXED HOUSEHOLD GOODS
+Sample Bill of Lading
+Relevant Dates
+Actual Arrival Date	Nov 15th, 2026
+Bill of Lading Overview
+Master BOL #	DEMO000789
+House BOL #	
+Bill Type	House
+Weight in KG	3100
+Volume	68 CM
+Transportation Mode	Vessel, containerized
+Foreign Port of Lading	Ningbo, China
+Commodity Description	MIXED HOUSEHOLD GOODS
+Shipper
+Shipper Name	NINGBO DEMO GENERAL TRADING CO
+Address	3 DEMO STREET NINGBO CHINA
+Consignee
+Consignee Name	DEMO OCEAN FORWARDING INC
+Address	9 PORT WAY SAVANNAH GA 31408
+#1 -- Container DEMU1234567
+Container Number	DEMU1234567
+Container Length	40 ft
+Container Type	45G1
+Load Status	Loaded
+Type of Service	FCL/FCL
+Cargo Description 1	MIXED HOUSEHOLD GOODS
+Tariff Information
+Harmonized Number	Harmonized Value	Harmonized Weight
+732393		3100
+Top Foreign Ports
+Port of Lading	Total Records	Recent Shipment
+Ningbo, China	33	Nov 15th, 2026
+Address and Name Permutations
+Company Name	Address	Last Record	Records
+HARBOR DEMO TRADING LLC	300 TEST BLVD SAVANNAH GA 31401	2026-11-15	33
+Phone Numbers
+Email Addresses
+© ImportInfo (demo fixture: fictional company)

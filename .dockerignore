@@ -1,0 +1,14 @@
+state/
+output/
+secrets/
+seeds/
+.env
+.venv/
+**/__pycache__/
+*.md
+!warekits_candidates/ai/prompts/*.md
+config.yaml
+*.egg-info/
+build/
+.git/
+.DS_Store

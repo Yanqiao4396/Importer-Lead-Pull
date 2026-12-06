@@ -1,0 +1,58 @@
+ImportInfo
+Companies
+SOUTHERN DEMO TILE CO
+SOUTHERN DEMO TILE CO
+200 SAMPLE DR STE 5 NORCROSS GA 30093 US
+Summary Information
+Total Records	58
+Consignee Records	58
+Notify Party Records	0
+First Shipment on File	Mar 3rd, 2019
+Most Recent Shipment on File	Nov 2nd, 2026
+Records in Last 30 Days	2
+Records in Last 90 Days	3
+Records in the Past Year	11
+Associated Companies
+Company Name	Recent Shipment	Total Records	Associations
+FOSHAN DEMO CERAMICS CO LTD	Nov 2nd, 2026	12	Shipper
+25 Most Recent Bills of Lading
+Run Date	Master BOL	House BOL	Voyage #	Bill Type	Carrier Code	IMO #	Vessel Name	Arrival Date	US Port	Foreign Port	Place of Receipt	Quantity	Weight	Type of Service	Shipper	Consignee	Notify Party	Commodity
+2026-11-20	DEMO000123		001E	Master	DEMO		DEMO VOYAGER	Nov 2nd, 2026	Savannah, Georgia	Nansha, China	Nansha, China	120 CTN	24000 KG	FCL/FCL	FOSHAN DEMO CERAMICS CO LTD	SOUTHERN DEMO TILE CO		PORCELAIN FLOOR TILE HS 6907.21
+2026-11-20	DEMO000123		001E	Master	DEMO		DEMO VOYAGER	Sep 9th, 2026	Savannah, Georgia	Nansha, China	Nansha, China	120 CTN	23500 KG	FCL/FCL	FOSHAN DEMO CERAMICS CO LTD	SOUTHERN DEMO TILE CO		PORCELAIN FLOOR TILE HS 6907.21
+Sample Bill of Lading
+Relevant Dates
+Actual Arrival Date	Nov 2nd, 2026
+Bill of Lading Overview
+Master BOL #	DEMO000456
+House BOL #	
+Bill Type	Master
+Weight in KG	24000
+Volume	68 CM
+Transportation Mode	Vessel, containerized
+Foreign Port of Lading	Nansha, China
+Commodity Description	PORCELAIN FLOOR TILE
+Shipper
+Shipper Name	FOSHAN DEMO CERAMICS CO LTD
+Address	2 DEMO AVENUE FOSHAN CHINA
+Consignee
+Consignee Name	SOUTHERN DEMO TILE CO
+Address	200 SAMPLE DR STE 5 NORCROSS GA 30093
+#1 -- Container DEMU1234567
+Container Number	DEMU1234567
+Container Length	40 ft
+Container Type	45G1
+Load Status	Loaded
+Type of Service	FCL/FCL
+Cargo Description 1	PORCELAIN FLOOR TILE
+Tariff Information
+Harmonized Number	Harmonized Value	Harmonized Weight
+690721		24000
+Top Foreign Ports
+Port of Lading	Total Records	Recent Shipment
+Nansha, China	58	Nov 2nd, 2026
+Address and Name Permutations
+Company Name	Address	Last Record	Records
+SOUTHERN DEMO TILE CO	200 SAMPLE DR STE 5 NORCROSS GA 30093	2026-11-02	58
+Phone Numbers
+Email Addresses
+© ImportInfo (demo fixture: fictional company)

@@ -1,0 +1,12 @@
+{
+  "goods_category": "general_wholesale",
+  "exclusion_reason": "freight_forwarder",
+  "closed": false,
+  "products": "mixed household goods",
+  "confidence": "high",
+  "evidence": [
+    "consignee_type forwarder",
+    "house BOLs consigned to DEMO OCEAN FORWARDING INC"
+  ],
+  "note": "imports arrive through a forwarder"
+}

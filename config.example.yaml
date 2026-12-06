@@ -1,0 +1,85 @@
+# Copy to config.yaml and edit. Secrets never go here: API keys come from
+# environment variables or are typed in when a run starts.
+
+run:
+  output_dir: ./output
+  state_db: ./state/warekits.sqlite
+  max_candidates_per_run: 200
+  # Target profile: which companies to look for and how to score them lives in profiles/<name>.yaml
+  # (cities, states, products, names to skip, scoring points). Switch for one run with
+  # `run --profile NAME`; list them with `warekits profiles`; check with `warekits conditions`.
+  profile: atlanta
+  profiles_dir: ./profiles
+
+sources:
+  # Web search: finds company websites in step 8. use_for_discovery: true also uses it in step 2 to find
+  # ImportInfo pages nationwide (the target profile sets use_for_discovery).
+  # provider tavily (default): Tavily Search API, key from TAVILY_API_KEY. Each search is a "basic"
+  #   search = 1 credit; the free plan has 1,000 credits a month. max_searches_per_run caps credits per run.
+  # Other options: anthropic (Claude's web search tool, uses ANTHROPIC_API_KEY, $10 per 1,000 searches
+  #   plus tokens) or brave (Brave Search API, key from SEARCH_API_KEY).
+  search_api: { enabled: true, provider: tavily, max_searches_per_run: 150, results_per_query: 20 }
+  seed_file: { enabled: false, path: ./seeds/urls.csv }      # backup only: columns url, note
+  importinfo: { enabled: true, fetch_method: browser }       # browser (Playwright) | plain_http
+  # importinfo_index (ImportInfo's city/state pages) and the HS/product query plan are set in the
+  # target profile (profiles/*.yaml).
+  importyeti: { enabled: false, fetch_method: browser }      # not built yet; JavaScript-heavy
+
+http:
+  user_agent_contact: ""     # REQUIRED: a URL or email the sites can contact, e.g. https://warekits.com
+  min_delay_seconds: 5
+  max_pages_per_host: 100
+  cache_ttl_days: 14
+  raw_cache_retention_days: 30
+  allow_browser: true        # needed for sources.importinfo.fetch_method: browser
+  timeout_seconds: 45
+
+ai:
+  provider: anthropic        # anthropic | none   (none = every AI step uses its fallback)
+  model: claude-opus-5-5
+  model_by_step: {}          # e.g. { consignee: claude-haiku-5-5 }
+  effort: medium             # low | medium | high | xhigh | max
+  refusal_fallback: true     # if the model declines a request, the API retries it on another model
+  steps: { consignee: true, classify: true, website: true }   # plug each AI step in or out
+  max_calls_per_run: 300
+
+# Profiles can override any of these (and goods_points, priority_a_min, priority_b_min).
+scoring:
+  asia_origins: ["China", "Vietnam", "Thailand", "Malaysia"]
+  min_bols_for_regular: 1
+  # Full-load test. null = no BOL counts as FCL, so every container profile is "unknown".
+  # Example once decided:
+  # fcl_test: { bill_types: [master, regular], min_weight_kg_per_40ft: 8000, service_types: null }
+  fcl_test: null
+  hs_digits: 6
+  merge_review_similarity: 90
+
+sheets:
+  # The Warekits Lead List: the long ID in its URL, docs.google.com/spreadsheets/d/<ID>/edit.
+  # Ask the project owner for it; it is kept out of the repo.
+  spreadsheet_id: "YOUR_SPREADSHEET_ID"
+  tab: "Candidates"
+  sheet_id: null             # optional: the Candidates tab's gid (from its URL), checked before writing
+  max_rows_per_append: 250
+  max_bytes_per_append: 100000
+  # Google access: sign in once with `warekits sheets-auth` (saves oauth_token_file), or use a
+  # service account JSON shared on the sheet as Editor. A service account file, if present, is used first.
+  credentials_file: ./secrets/google-service-account.json
+  oauth_client_secrets: ./secrets/oauth-client.json
+  oauth_token_file: ./secrets/google-token.json
+
+dedupe:
+  # Each known lead: names, plus city and/or domain when known.
+  # Without city or domain, a name match only flags the row for review.
+  known_leads:
+    - { names: ["TSG", "The Shekia Group"], city: null, domain: null }
+    - { names: ["KCD"],                     city: null, domain: null }
+    - { names: ["J&K Cabinetry"],           city: null, domain: null }
+    - { names: ["Tops"],                    city: null, domain: null }
+    - { names: ["KWW"],                     city: null, domain: null }
+    - { names: ["Star Kitchen Cabinets"],   city: null, domain: null }
+    - { names: ["SLK"],                     city: null, domain: null }
+  domain_denylist: ["importinfo.com", "importyeti.com", "bizapedia.com",
+                    "opencorporates.com", "linkedin.com", "facebook.com",
+                    "yelp.com", "mapquest.com", "zoominfo.com", "dnb.com",
+                    "buzzfile.com", "amazon.com"]

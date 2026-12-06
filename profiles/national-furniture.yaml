@@ -1,0 +1,16 @@
+# The original national search: finds ImportInfo pages through web search by HS code and product.
+# Uses Tavily credits (about one per query) and is not limited to Georgia.
+description: "Nationwide, through web search: HS 9403 furniture first, then cabinets/vanities, then flooring/tile"
+
+sources:
+  importinfo_index:
+    enabled: false
+  search_api:
+    use_for_discovery: true
+
+query_plan:
+  hs_first: ["9403.10","9403.20","9403.30","9403.40","9403.50","9403.60",
+             "9403.70","9403.82","9403.83","9403.89","9403.91","9403.99"]
+  product_terms: ["kitchen cabinets", "bathroom vanity", "furniture", "RTA cabinets"]
+  lower_priority_terms: ["flooring", "tile", "bath fixtures", "interior doors"]
+  seed_cities: []

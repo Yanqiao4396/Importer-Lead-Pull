@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "warekits-candidates"
+version = "0.1.0"
+description = "Finds and scores US import distributors as Warekits candidates and appends them to the Candidates tab."
+requires-python = ">=3.11"
+dependencies = [
+  "httpx[brotli]>=0.28",
+  "pydantic>=2.9",
+  "PyYAML>=6.0",
+  "tldextract>=5.1",
+  "rapidfuzz>=3.10",
+  "anthropic>=2.17",
+  "google-api-python-client>=2.150",
+  "google-auth>=2.35",
+  "google-auth-oauthlib>=1.2",
+  "playwright>=1.50",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+warekits = "warekits_candidates.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["warekits_candidates*"]
+
+[tool.setuptools.package-data]
+"warekits_candidates.ai" = ["prompts/*.md"]

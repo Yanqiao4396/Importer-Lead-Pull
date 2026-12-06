@@ -1,0 +1,12 @@
+{
+  "goods_category": "other_bulky",
+  "exclusion_reason": "none",
+  "closed": false,
+  "products": "porcelain floor tile",
+  "confidence": "high",
+  "evidence": [
+    "HS 6907.21",
+    "commodity: PORCELAIN FLOOR TILE"
+  ],
+  "note": "tile importer"
+}

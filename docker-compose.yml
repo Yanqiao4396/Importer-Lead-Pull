@@ -1,0 +1,27 @@
+# Usage:  ./scripts/setup.sh once, then  docker compose run --rm warekits run --dry-run
+# (Run setup first: if config.yaml is missing, Docker creates an empty folder in its place.)
+# stdin_open + tty let the pipeline ask for API keys at the start of a run.
+services:
+  warekits:
+    build: .
+    image: warekits-candidates:latest
+    stdin_open: true
+    tty: true
+    working_dir: /app
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+      - ./profiles:/app/profiles:ro        # target profiles: edit these without rebuilding
+      - ./state:/app/state
+      - ./output:/app/output
+      - ./seeds:/app/seeds:ro
+      - ./tests:/app/tests:ro              # demo fixtures for `run --offline`
+      - ./secrets:/app/secrets             # Google OAuth client + saved sign-in (writable so the token can be saved)
+    environment:
+      # Leave these unset to be asked at run start. Set them in a local .env file to skip the prompt.
+      - ANTHROPIC_API_KEY
+      - TAVILY_API_KEY
+      - SEARCH_API_KEY                     # only for provider: brave
+      - GOOGLE_APPLICATION_CREDENTIALS
+    ports:
+      - "8765:8765"                        # only used by `warekits sheets-auth` (OAuth sign-in)
+    shm_size: "1gb"                        # Chromium needs more shared memory than Docker's default

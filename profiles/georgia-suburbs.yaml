@@ -1,0 +1,15 @@
+# Mid-size importers: skips Atlanta itself (mostly very large companies) and starts with suburban
+# and North Georgia cities where distributors cluster.
+description: "Norcross, Duluth, Lawrenceville, Marietta, Dalton, then the rest of Georgia; no Atlanta city page"
+
+sources:
+  importinfo_index:
+    enabled: true
+    start_cities: ["georgia/norcross", "georgia/duluth", "georgia/lawrenceville",
+                   "georgia/marietta", "georgia/dalton"]
+    follow_nearby: true
+    states: ["georgia"]
+    max_index_pages: 40
+    min_records_90d: 1
+  search_api:
+    use_for_discovery: false

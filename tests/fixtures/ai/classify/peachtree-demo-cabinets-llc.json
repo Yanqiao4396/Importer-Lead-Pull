@@ -1,0 +1,12 @@
+{
+  "goods_category": "furniture_9403",
+  "exclusion_reason": "none",
+  "closed": false,
+  "products": "wooden kitchen cabinets",
+  "confidence": "high",
+  "evidence": [
+    "HS 9403.40 on tariff line",
+    "commodity: WOODEN KITCHEN CABINETS"
+  ],
+  "note": "cabinet importer"
+}

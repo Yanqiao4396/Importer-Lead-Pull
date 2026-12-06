@@ -1,0 +1,62 @@
+ImportInfo
+Companies
+PEACHTREE DEMO CABINETS LLC
+PEACHTREE DEMO CABINETS LLC
+100 EXAMPLE PKWY NW ATLANTA GA 30318 US
+Summary Information
+Total Records	214
+Consignee Records	214
+Notify Party Records	0
+First Shipment on File	Mar 3rd, 2019
+Most Recent Shipment on File	Nov 20th, 2026
+Records in Last 30 Days	2
+Records in Last 90 Days	12
+Records in the Past Year	41
+Associated Companies
+Company Name	Recent Shipment	Total Records	Associations
+SHENZHEN DEMO WOODWORK CO LTD	Nov 20th, 2026	12	Shipper
+25 Most Recent Bills of Lading
+Run Date	Master BOL	House BOL	Voyage #	Bill Type	Carrier Code	IMO #	Vessel Name	Arrival Date	US Port	Foreign Port	Place of Receipt	Quantity	Weight	Type of Service	Shipper	Consignee	Notify Party	Commodity
+2026-11-20	DEMO000123		001E	Master	DEMO		DEMO VOYAGER	Nov 20th, 2026	Savannah, Georgia	Yantian, China	Yantian, China	120 CTN	14200 KG	FCL/FCL	SHENZHEN DEMO WOODWORK CO LTD	PEACHTREE DEMO CABINETS LLC		WOODEN KITCHEN CABINETS HS 9403.40
+2026-11-20	DEMO000123		001E	Master	DEMO		DEMO VOYAGER	Nov 12th, 2026	Savannah, Georgia	Yantian, China	Yantian, China	120 CTN	14200 KG	FCL/FCL	SHENZHEN DEMO WOODWORK CO LTD	PEACHTREE DEMO CABINETS LLC		WOODEN KITCHEN CABINETS HS 9403.40
+2026-11-20	DEMO000123		001E	Master	DEMO		DEMO VOYAGER	Nov 5th, 2026	Savannah, Georgia	Yantian, China	Yantian, China	120 CTN	14200 KG	FCL/FCL	SHENZHEN DEMO WOODWORK CO LTD	PEACHTREE DEMO CABINETS LLC		WOODEN KITCHEN CABINETS HS 9403.40
+2026-11-20	DEMO000123		001E	Master	DEMO		DEMO VOYAGER	Oct 28th, 2026	Savannah, Georgia	Haiphong, Vietnam	Haiphong, Vietnam	120 CTN	13100 KG	FCL/FCL	HANOI DEMO FURNITURE JSC	PEACHTREE DEMO CABINETS LLC		BATHROOM VANITY CABINETS HS 9403.60
+Sample Bill of Lading
+Relevant Dates
+Actual Arrival Date	Nov 20th, 2026
+Bill of Lading Overview
+Master BOL #	DEMO000123
+House BOL #	
+Bill Type	Master
+Weight in KG	14200
+Volume	68 CM
+Transportation Mode	Vessel, containerized
+Foreign Port of Lading	Yantian, China
+Commodity Description	WOODEN KITCHEN CABINETS
+Shipper
+Shipper Name	SHENZHEN DEMO WOODWORK CO LTD
+Address	1 DEMO ROAD SHENZHEN CHINA
+Consignee
+Consignee Name	PEACHTREE DEMO CABINETS LLC
+Address	100 EXAMPLE PKWY NW ATLANTA GA 30318
+#1 -- Container DEMU1234567
+Container Number	DEMU1234567
+Container Length	40 ft
+Container Type	45G1
+Load Status	Loaded
+Type of Service	FCL/FCL
+Cargo Description 1	WOODEN KITCHEN CABINETS
+Tariff Information
+Harmonized Number	Harmonized Value	Harmonized Weight
+9403400000		14200
+Top Foreign Ports
+Port of Lading	Total Records	Recent Shipment
+Yantian, China	150	Nov 20th, 2026
+Haiphong, Vietnam	60	Oct 28th, 2026
+Address and Name Permutations
+Company Name	Address	Last Record	Records
+PEACHTREE DEMO CABINETS LLC	100 EXAMPLE PKWY NW ATLANTA GA 30318	2026-11-20	200
+PEACHTREE DEMO CABINET	100 EXAMPLE PKWY NW ATLANTA GA 30318	2025-06-01	14
+Phone Numbers
+Email Addresses
+© ImportInfo (demo fixture: fictional company)

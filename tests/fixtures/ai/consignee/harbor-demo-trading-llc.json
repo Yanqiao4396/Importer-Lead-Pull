@@ -1,0 +1,9 @@
+{
+  "consignee_type": "forwarder",
+  "confidence": "high",
+  "evidence": [
+    "sample BOL consignee: DEMO OCEAN FORWARDING INC, 9 PORT WAY SAVANNAH GA",
+    "bill type: house on every row"
+  ],
+  "note": "goods consigned to a forwarder's address"
+}
